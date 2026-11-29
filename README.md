@@ -141,3 +141,14 @@ js/engine.js        Placement search, prerequisite gating, mastery, points, badg
 js/ui.js            Lesson view, practice flow, dashboard, map, parent zone
 js/main.js          Bootstrap
 ```
+
+## Shir Rush (Hebrew through song lyrics)
+
+`hebrew/index.html` is a separate, self-contained game for learning Hebrew from song
+lyrics: a Three.js neon night-drive where you steer through the right word gates to
+unlock each line of a song. It ships with traditional and public-domain songs
+(Shalom Chaverim, Hava Nagila, Ma Nishtana, Eli Eli, Hatikvah and more), and
+**Add a song** turns lyrics you paste into a new level (with Claude glossing every
+word). Words move through new → meaning → recall → listen/fill-the-lyric stages as
+you get them right, and misses send them back. Open `hebrew/index.html` directly;
+progress saves in the browser.
